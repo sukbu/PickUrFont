@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-text="optionsTitle">Chrome profile fonts · PickUrFont</title>
+<link rel="stylesheet" href="options.css">
+<main>
+  <div class="language"><label for="language">Language / 언어</label>
+    <select id="language"><option value="en" lang="en">English</option><option value="ko" lang="ko">한국어</option></select></div>
+  <h1 data-text="heading"></h1>
+  <p data-text="intro"></p>
+  <label for="font" data-text="font"></label>
+  <select id="font" disabled></select>
+  <div class="actions">
+    <button id="apply" data-text="apply" disabled></button>
+    <button id="restore" data-text="restore" disabled></button>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <table>
+    <caption data-text="table"></caption>
+    <thead><tr><th data-text="script"></th><th data-text="standard"></th><th data-text="serif"></th><th data-text="sansserif"></th></tr></thead>
+    <tbody id="values"></tbody>
+  </table>
+  <p data-text="footer"></p>
+  <a href="sample.html" target="_blank" rel="noopener" data-text="compareLink"></a>
+</main>
+<script src="options.js" type="module"></script>
+</html>

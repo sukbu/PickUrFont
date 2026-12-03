@@ -1,0 +1,21 @@
+LIBRARY user32.dll
+EXPORTS
+DestroyIcon
+GetSystemMetrics
+LoadImageW
+DialogBoxParamW
+EnableWindow
+EndDialog
+GetDC
+GetDlgItem
+InvalidateRect
+MessageBoxExW
+MessageBoxW
+ReleaseDC
+SendDlgItemMessageW
+SendMessageW
+SetWindowTextW
+SetDlgItemTextW
+SystemParametersInfoW
+SendMessageTimeoutW
+PostMessageW

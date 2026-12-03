@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "PickUrFont · Chrome profile fonts"
+  },
+  "description": {
+    "message": "Choose or restore the default web fonts for this Chrome profile."
+  },
+  "open": {
+    "message": "Open PickUrFont settings"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "PickUrFont · Chrome 프로필 글꼴"
+  },
+  "description": {
+    "message": "이 Chrome 프로필에서 웹페이지가 사용하는 기본 글꼴을 선택하고 복원합니다."
+  },
+  "open": {
+    "message": "PickUrFont 글꼴 설정 열기"
+  }
+}

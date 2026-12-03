@@ -1,0 +1,13 @@
+LIBRARY advapi32.dll
+EXPORTS
+GetTokenInformation
+OpenProcessToken
+RegCreateKeyExW
+RegCloseKey
+RegCreateKeyTransactedW
+RegDeleteValueW
+RegEnumValueW
+RegOpenKeyExW
+RegOpenKeyTransactedW
+RegQueryValueExW
+RegSetValueExW
