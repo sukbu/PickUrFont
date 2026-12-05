@@ -4,6 +4,14 @@
 
 PickUrFont lets you preview installed fonts, apply a font to classic Windows controls, and restore your settings. The desktop app is written in C. A separate Chrome extension changes the default web fonts of a single browser profile.
 
+## Interface preview
+
+![PickUrFont 0.2.6 Windows font picker and Chrome extension layout in Korean](docs/preview/PickUrFont_0.2.6_Layout.png)
+
+[Download the complete project ZIP](https://github.com/sukbu/PickUrFont/archive/refs/heads/main.zip)
+
+After extraction, open [the interactive guide](docs/preview/PickUrFont_0.2.6_Layout.html) in a browser to explore the Windows window, Chrome options, and font samples in English or Korean. The guide uses example settings. To try the Windows app, double-click `BUILD_AND_RUN.cmd` in the project folder.
+
 ## Build and run
 
 1. Extract the entire ZIP into a writable folder.

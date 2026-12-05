@@ -6,6 +6,14 @@
 
 Windows 탐색기, 프로그램 제목 표시줄과 Chrome 확장 도구 모음에서 한글 ‘가’ 아이콘으로 PickUrFont를 찾을 수 있습니다.
 
+## 화면 미리보기
+
+![PickUrFont 0.2.6의 Windows 메인 창, Chrome 확장 옵션과 글꼴 비교 페이지](docs/preview/PickUrFont_0.2.6_Layout.png)
+
+[미리보기와 전체 소스 ZIP 다운로드](https://github.com/sukbu/PickUrFont/archive/refs/heads/main.zip)
+
+압축을 푼 뒤 [인터랙티브 미리보기](docs/preview/PickUrFont_0.2.6_Layout.html)를 브라우저에서 열면 Windows 메인 창, Chrome 확장 옵션, 글꼴 비교 페이지를 한국어와 영어로 살펴볼 수 있습니다. 표시값은 예시입니다. 실제 Windows 앱을 사용하려면 프로젝트 폴더의 `BUILD_AND_RUN.cmd`를 더블클릭하세요.
+
 ## 표시 언어
 
 창 위쪽 **Language / 언어**에서 **English** 또는 **한국어**를 선택하면 바로 전환됩니다. 첫 실행은 Windows 표시 언어가 한국어이면 한국어로, 그 밖에는 영어로 열립니다. 선택은 Windows 계정별로 저장합니다. 표시 언어를 바꿔도 선택한 글꼴, 입력한 미리보기 문구와 진행 중인 다운로드는 유지됩니다. Windows 글꼴 뷰어, 설정 및 관리자 승인 창은 Windows의 언어 설정을 따릅니다.
